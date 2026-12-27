@@ -3768,9 +3768,9 @@ __metadata:
   linkType: hard
 
 "core-js@npm:^3.6.5":
-  version: 3.19.3
-  resolution: "core-js@npm:3.19.3"
-  checksum: eaa7afd87411393a7b1637fd0813957f689e91007219b6a951a1fe1aa08edccfddbbfbb1acb281a76dbe90b42fe7768377289258d81ba46e13c9919527aee95a
+  version: 3.52.0
+  resolution: "core-js@npm:3.52.0"
+  checksum: d7ca06a7f9b0864b8d489b4a8f198e2f66ae4b284740e6d5513d13cb637b64589f641947dcd46018bfe089f3585aace8d87cd0caa3d84e9c29f2c9745f261d4c
   languageName: node
   linkType: hard
 
